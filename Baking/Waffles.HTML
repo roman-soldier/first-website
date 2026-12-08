@@ -1,47 +1,128 @@
 <!DOCTYPE html>
 <html>
+    <head>
+        <title>Waffles</title>
+        <style>
+            body {
+                background-color: sandybrown;
+                color: #333;
+                max-width: 1000px;
+                margin: 40px auto;
+                padding: 0 20px;
+                font-family: Arial, sans-serif;
+            }
+
+            .times {
+                display: flex;
+                gap: 40px;
+                margin: 20px 0;
+            }
+
+            .recipe-layout {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 30px;
+                align-items: start;
+            }
+
+            .waffle-image img {
+                display: block;
+                width: 100%;
+                max-width: 500px;
+                height: auto;
+                border-radius: 16px;
+            }
+
+            .ingredients {
+                padding: 20px;
+                background-color: #fff2d8;
+                border: 2px solid #8b5a2b;
+                border-radius: 16px;
+            }
+
+            .ingredients ul {
+                margin: 0;
+                padding-left: 25px;
+            }
+
+            .ingredients li {
+                margin-bottom: 10px;
+                line-height: 1.5;
+            }
+
+            .instructions {
+                margin-top: 30px;
+                padding: 20px;
+                background-color: #fff2d8;
+                border: 2px solid #8b5a2b;
+                border-radius: 16px;
+            }
+
+            .instructions ol {
+                margin: 0;
+                padding-left: 25px;
+            }
+
+            .instructions li {
+                margin-bottom: 12px;
+                line-height: 1.5;
+            }
+
+            @media (max-width: 700px) {
+                .recipe-layout {
+                    grid-template-columns: 1fr;
+                }
+
+                .times {
+                    flex-wrap: wrap;
+                    gap: 12px 30px;
+                }
+            }
+        </style>
+    </head>
     <body>
-        <a href="Baking.html">Back to Baking Recipes</a><br><br><br>
+        <a href="Baking.html">Back to Baking Recipes</a>
 
         <h1>Waffles</h1>
         <p>Here is a simple recipe for delicious waffles!</p>
-        <table>
-            <tr>
-                <th>Prep Time</th>
-                <th>Cook Time</th>
-                <th>Total Time</th>
-            </tr>
-            <tr>
-                <td>10 minutes</td>
-                <td>5 minutes</td>
-                <td>15 minutes</td>
-            </tr>
-        </table>
-        <table>>
-        <td><img src="../images/waffle.jpg" alt="Waffles" width="500" height="500" /></td>
-        <td><h2>Ingredients:</h2>
-        <ul>
-            <li>2 cups all-purpose flour</li>
-            <li>1 cup granulated sugar</li>
-            <li>6 tablespoon baking powder</li>
-            <li>1/2 teaspoon salt</li>
-            <li>3 large eggs</li>
-            <li>less than 3 cups milk</li>
-            <li>1 teaspoon vanilla extract</li>
-        </ul></td>
-        <tr>
-            <td>
-        <h2>Instructions for waffles:</h2>
-        <ol>
-            <li>Preheat your waffle iron according to your braincell's instructions.</li>
-            <li>In a large bowl, whisk together the flour, sugar, baking powder, and salt.</li>
-            <li>In another bowl, beat the eggs and then add the milk and vanilla extract. Mix well.</li>
-            <li>Pour the wet ingredients into the dry ingredients and stir until just combined. Do not overmix; it's okay if there are a few lumps.</li>
-            <li>Lightly grease the waffle iron with cooking spray or melted butter.</li>
-            <li>Pour enough batter onto the waffle iron to cover the surface (amount may vary depending on your waffle iron).</li>
-            <li>Close the waffle iron and cook according to the manufacturer's instructions until golden brown and crisp.</li>
-            <li>Carefully remove the waffle and serve immediately with your favorite toppings! Including maple syrup.</li>
-        </ol></td>
-        </tr>
+
+        <div class="times">
+            <div><strong>Prep Time</strong><br>10 minutes</div>
+            <div><strong>Cook Time</strong><br>5 minutes</div>
+            <div><strong>Total Time</strong><br>15 minutes</div>
+        </div>
+
+        <div class="recipe-layout">
+            <div class="waffle-image">
+                <img src="../images/waffle.jpg" alt="Waffles" />
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients:</h2>
+                <ul>
+                    <li>2 cups all-purpose flour</li>
+                    <li>1 cup granulated sugar</li>
+                    <li>6 tablespoon baking powder</li>
+                    <li>1/2 teaspoon salt</li>
+                    <li>3 large eggs</li>
+                    <li>less than 3 cups milk</li>
+                    <li>1 teaspoon vanilla extract</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h2>Instructions for waffles:</h2>
+            <ol>
+                <li>Preheat your waffle iron according to the manufacturer's instructions.</li>
+                <li>In a large bowl, whisk together the flour, sugar, baking powder, and salt.</li>
+                <li>In another bowl, beat the eggs and then add the milk and vanilla extract. Mix well.</li>
+                <li>Pour the wet ingredients into the dry ingredients and stir until just combined. Do not overmix; it's okay if there are a few lumps.</li>
+                <li>Lightly grease the waffle iron with cooking spray or melted butter.</li>
+                <li>Pour enough batter onto the waffle iron to cover the surface (amount may vary depending on your waffle iron).</li>
+                <li>Close the waffle iron and cook according to the manufacturer's instructions until golden brown and crisp.</li>
+                <li>Carefully remove the waffle and serve immediately with your favorite toppings, including maple syrup.</li>
+            </ol>
+        </div>
     </body>
 </html>
